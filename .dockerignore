@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.git/
+instance/
+Uploaded_Files/
+legacy/
+tests_assets/
+.vscode/

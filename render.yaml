@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: deepfakedetection
+    runtime: docker
+    plan: starter        # ResNeXt50 + torch needs more than the 512 MB free tier
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: HOST
+        value: 0.0.0.0
+      - key: SECRET_KEY
+        generateValue: true
+      - key: SESSION_COOKIE_SECURE
+        value: "1"

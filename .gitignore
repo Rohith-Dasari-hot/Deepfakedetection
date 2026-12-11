@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+instance/
+Uploaded_Files/
+datasets/*.zip
+model/*.pt
+*.pt
+.ipynb_checkpoints/
